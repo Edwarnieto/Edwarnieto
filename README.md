@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**Edwarnieto/Edwarnieto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- :robot: **ia engineer**
+- :oncoming_automobile: Car, racing and simulator fan
+- :roket: ¡I believe in changing the world with technology!
 
-Here are some ideas to get you started:
+##
+### A little about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ¡Hello! I am an **AI engineer in training**. I’m passionate about exploring how artificial intelligence and software development can solve real-world problems. I firmly believe in the potential of technology to build a better world for all.
+##
+# Contact me in:
+
+[GitHub](https://github.com/Edwarnieto "Plataforma de desarrollo colaborativo")
+
+[Linkedin](https://www.linkedin.com/in/edwar-nieto-b09944430/ "Plataforma de desarrollo colaborativo")
+
