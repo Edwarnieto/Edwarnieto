@@ -2,7 +2,7 @@
 
 - :robot: **ia engineer**
 - :oncoming_automobile: Car, racing and simulator fan
-- :roket: ¡I believe in changing the world with technology!
+- :rocket: ¡I believe in changing the world with technology!
 
 ##
 ### A little about me
